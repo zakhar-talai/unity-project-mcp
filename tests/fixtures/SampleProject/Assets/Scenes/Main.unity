@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &10
+GameObject:
+  m_Component:
+  - component: {fileID: 11}
+  m_Name: World
+  m_IsActive: 1
+--- !u!4 &11
+Transform:
+  m_GameObject: {fileID: 10}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!1001 &20
+PrefabInstance:
+  m_Modification:
+    m_TransformParent: {fileID: 11}
+    m_Modifications:
+    - target: {fileID: 100, guid: dddddddddddddddddddddddddddddddd, type: 3}
+      propertyPath: m_Name
+      value: Installer.Game
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dddddddddddddddddddddddddddddddd, type: 3}
+      propertyPath: managedReferences[2]._config
+      value:
+      objectReference: {fileID: 11400000, guid: cccccccccccccccccccccccccccccccc, type: 2}
+  m_SourcePrefab: {fileID: 100100000, guid: dddddddddddddddddddddddddddddddd, type: 3}

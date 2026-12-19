@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_Name: UI_ru
+  m_LocaleId:
+    m_Code: ru
+  m_SharedData: {fileID: 11400000, guid: ffffffffffffffffffffffffffffffff, type: 2}
+  m_TableData:
+  - m_Id: 1
+    m_Localized: "Играть"
+  - m_Id: 2
